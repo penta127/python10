@@ -1,17 +1,17 @@
 # py10
 
-Python の応用トピックを扱う最終演習ステージです。
-関数型プログラミングやスコープ、デコレータなど高度な言語機能に取り組みます。
+このフォルダでは、Python の応用トピックを扱う最終演習をします。
+関数型プログラミングやスコープ、デコレータなど、高度な言語機能を使ってコードを書きます。
 
-## どんなことをやるか
+## 何をする課題か
 
-- `lambda_spells.py`: `lambda` と無名関数の使い方
-- `higher_magic.py`: 高階関数と関数を引数に取る設計
-- `scope_mysteries.py`: ローカル・グローバル・クロージャの理解
-- `functools_artifacts.py`: `functools` のユーティリティ活用
-- `decorator_mastery.py`: デコレータの定義と応用
+- `ex0/lambda_spells.py`: `lambda` を使って、簡潔な関数を書く
+- `ex1/higher_magic.py`: 関数を引数として渡す高階関数を使って処理を組み立てる
+- `ex2/scope_mysteries.py`: 変数の見える範囲やクロージャの動きを確認する
+- `ex3/functools_artifacts.py`: `functools` の機能を使って、処理を整理する
+- `ex4/decorator_mastery.py`: デコレータで関数の前後に処理を追加する
 
-## 目的
+## ここで学ぶこと
 
 - Python の関数型的な考え方を身につける
 - スコープと名前解決の仕組みを深く理解する
